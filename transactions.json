@@ -1,0 +1,18 @@
+[
+    {
+        "id": "20261202214634150264",
+        "description": "grocery  shopping",
+        "amount": 15000.0,
+        "type": "Expense",
+        "category": "Food",
+        "date": "2026-12-02"
+    },
+    {
+        "id": "20261202215012929100",
+        "description": "travel",
+        "amount": 45000.0,
+        "type": "Income",
+        "category": "Travel",
+        "date": "2026-12-02"
+    }
+]
